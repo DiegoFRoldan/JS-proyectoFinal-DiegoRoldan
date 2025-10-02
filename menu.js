@@ -1,5 +1,3 @@
-// menu.js
-
 let usuariosRegistrados = [];
 let usuarioActual = null;
 let sesionActiva = false;
