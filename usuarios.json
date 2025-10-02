@@ -1,0 +1,5 @@
+[
+    { "usuario": "admin", "pin": "1234", "saldo": 5000 },
+    { "usuario": "usuario1", "pin": "4321", "saldo": 2500 },
+    { "usuario": "usuario2", "pin": "5678", "saldo": 1000 }
+]

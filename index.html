@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cajero Automático</title>
+    <link rel="stylesheet" href="css.css" />
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+</head>
+
+<body>
+    <h1>Cajero Automático</h1>
+
+    <div id="Cajero-actions">
+        <!-- Aquí se mostrarán los botones Ingresar / Registrarse o el menú principal -->
+        <button onclick="showLoginInputs()">Ingresar</button>
+        <button onclick="showRegisterInputs()">Registrarse</button>
+    </div>
+
+    <div id="form-container" style="display:none;">
+        <!-- Formulario Login -->
+        <form id="login-form">
+            <label>Usuario: <input type="text" id="login-username" /></label><br />
+            <label>PIN: <input type="password" id="login-pin" maxlength="4" /></label><br />
+            <button type="button" onclick="performLogin()">Ingresar</button>
+            <button type="button" onclick="hideForms()">Cancelar</button>
+        </form>
+
+        <!-- Formulario Registro -->
+        <form id="register-form">
+            <label>Usuario: <input type="text" id="register-username" /></label><br />
+            <label>PIN (4 dígitos): <input type="password" id="register-pin" maxlength="4" /></label><br />
+            <label>Saldo inicial: <input type="number" id="register-saldo" min="0" step="0.01" /></label><br />
+            <button type="button" onclick="performRegister()">Registrar</button>
+            <button type="button" onclick="hideForms()">Cancelar</button>
+        </form>
+
+        <!-- Formulario Depósito -->
+        <form id="deposit-form">
+            <label>Monto a depositar: <input type="number" id="deposit-amount" min="0.01" step="0.01" /></label><br />
+            <button type="button" onclick="performDeposit()">Depositar</button>
+            <button type="button" onclick="hideForms()">Cancelar</button>
+        </form>
+
+        <!-- Formulario Retiro -->
+        <form id="withdraw-form">
+            <label>Monto a retirar: <input type="number" id="withdraw-amount" min="0.01" step="0.01" /></label><br />
+            <button type="button" onclick="performWithdraw()">Retirar</button>
+            <button type="button" onclick="hideForms()">Cancelar</button>
+        </form>
+    </div>
+
+    <div id="receipt"></div>
+
+    
+    <script src="menu.js"></script>
+</body>
+</html>
+
+
