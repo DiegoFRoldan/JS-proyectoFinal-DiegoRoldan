@@ -8,7 +8,6 @@ function mostrarRecibo(mensaje) {
     const receiptDiv = document.getElementById('receipt');
     receiptDiv.textContent = mensaje;
 }
-
 async function cargarUsuarios() {
     try {
         const response = await fetch('usuarios.json');
